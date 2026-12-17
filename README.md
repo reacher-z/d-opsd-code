@@ -79,7 +79,7 @@ python parse_and_get_acc.py
 
 ## Citation
 
-If you use FlashLoop in research, please cite it:
+If you use d-OPSD in your research, please cite the paper below. The same citation is available in [CITATION.cff](CITATION.cff).
 
 ```bibtex
 @article{luo2026learning,
